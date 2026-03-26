@@ -336,7 +336,6 @@ class PiPlus(Robot):
             "rle6",
             "he1",
             "he2",
-            "te1",
         )
 
     @property
@@ -367,7 +366,6 @@ class PiPlus(Robot):
             "Right_Ankle_Roll": "rle6",
             "Head_yaw": "he1",
             "Head_pitch": "he2",
-            "Waist": "te1",
         }
 
     @property
@@ -408,7 +406,6 @@ class PiPlus(Robot):
                 ),
                 False,
             ),
-            "Waist": (("Waist",), False),
             "Hip_Pitch": (
                 (
                     "Left_Hip_Pitch",
